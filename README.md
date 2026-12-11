@@ -28,6 +28,8 @@
   <img alt="tests" src="https://img.shields.io/badge/tests-470%20py%20%C2%B7%2090%20ts-3fb950">
   <img alt="i18n" src="https://img.shields.io/badge/CZ%20%2F%20EN-bilingual-e3b341">
   <img alt="License AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-4c1">
+  <br>
+  <a href="https://ko-fi.com/martin8o"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support_this_project-FF5E5B?logo=ko-fi&logoColor=white"></a>
 </p>
 
 ---
@@ -325,6 +327,10 @@ and the [rliable](https://github.com/google-research/rliable) methodology (Agarw
 
 The Doom environments run on ViZDoom, which bundles the ZDoom engine and ships the
 [Freedoom](https://freedoom.github.io/) game data (BSD-licensed) — **RL Lab ships no Doom WADs of its own**.
+
+## Support
+
+RL Lab is free. If it helps you learn or teach, you can [buy me a coffee on Ko-fi](https://ko-fi.com/martin8o).
 
 ## License
 
