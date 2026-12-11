@@ -45,7 +45,7 @@ _vizdoom.ini
 _vizdoom/
 
 # ── Editor / OS ─────────────────────────────────────────────
-.claude/settings.local.json
+.claude/
 .idea/
 .vscode/
 .DS_Store
